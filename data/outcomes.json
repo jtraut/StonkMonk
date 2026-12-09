@@ -1,5 +1,95 @@
 [
   {
+    "ticker": "ROIV",
+    "pick_date": "2026-12-09",
+    "track": "algorithmic",
+    "action": "buy",
+    "price_at_pick": 46.6,
+    "return_5d": null,
+    "return_30d": null,
+    "return_all_time": -1.44
+  },
+  {
+    "ticker": "REGN",
+    "pick_date": "2026-12-09",
+    "track": "ai",
+    "action": "buy",
+    "price_at_pick": 1060.48,
+    "return_5d": null,
+    "return_30d": null,
+    "return_all_time": -2.38
+  },
+  {
+    "ticker": "QNST",
+    "pick_date": "2026-12-09",
+    "track": "algorithmic",
+    "action": "buy",
+    "price_at_pick": 22.1,
+    "return_5d": null,
+    "return_30d": null,
+    "return_all_time": -8.33
+  },
+  {
+    "ticker": "MNRO",
+    "pick_date": "2026-12-09",
+    "track": "algorithmic",
+    "action": "caution",
+    "price_at_pick": 6.4,
+    "return_5d": null,
+    "return_30d": null,
+    "return_all_time": 1.56
+  },
+  {
+    "ticker": "EXTR",
+    "pick_date": "2026-12-09",
+    "track": "ai",
+    "action": "buy",
+    "price_at_pick": 30.59,
+    "return_5d": null,
+    "return_30d": null,
+    "return_all_time": -8.63
+  },
+  {
+    "ticker": "COGT",
+    "pick_date": "2026-12-09",
+    "track": "algorithmic",
+    "action": "caution",
+    "price_at_pick": 26.2,
+    "return_5d": null,
+    "return_30d": null,
+    "return_all_time": 46.83
+  },
+  {
+    "ticker": "CARL",
+    "pick_date": "2026-12-09",
+    "track": "algorithmic",
+    "action": "buy",
+    "price_at_pick": 25.66,
+    "return_5d": null,
+    "return_30d": null,
+    "return_all_time": 1.33
+  },
+  {
+    "ticker": "ARGX",
+    "pick_date": "2026-12-09",
+    "track": "ai",
+    "action": "buy",
+    "price_at_pick": 1186.07,
+    "return_5d": null,
+    "return_30d": null,
+    "return_all_time": 0.75
+  },
+  {
+    "ticker": "ANNX",
+    "pick_date": "2026-12-09",
+    "track": "algorithmic",
+    "action": "caution",
+    "price_at_pick": 2.36,
+    "return_5d": null,
+    "return_30d": null,
+    "return_all_time": 44.07
+  },
+  {
     "ticker": "WEN",
     "pick_date": "2026-12-08",
     "track": "ai",
@@ -275,7 +365,7 @@
     "track": "algorithmic",
     "action": "buy",
     "price_at_pick": 26.57,
-    "return_5d": null,
+    "return_5d": -1.58,
     "return_30d": null,
     "return_all_time": -1.58
   },
@@ -285,7 +375,7 @@
     "track": "algorithmic",
     "action": "buy",
     "price_at_pick": 45.19,
-    "return_5d": null,
+    "return_5d": 1.64,
     "return_30d": null,
     "return_all_time": 1.64
   },
@@ -295,7 +385,7 @@
     "track": "ai",
     "action": "buy",
     "price_at_pick": 36.2,
-    "return_5d": null,
+    "return_5d": 7.65,
     "return_30d": null,
     "return_all_time": 7.65
   },
@@ -305,7 +395,7 @@
     "track": "ai",
     "action": "buy",
     "price_at_pick": 5.41,
-    "return_5d": null,
+    "return_5d": 9.98,
     "return_30d": null,
     "return_all_time": 9.98
   },
@@ -315,7 +405,7 @@
     "track": "algorithmic",
     "action": "caution",
     "price_at_pick": 0.46,
-    "return_5d": null,
+    "return_5d": -10.87,
     "return_30d": null,
     "return_all_time": -10.87
   },
@@ -325,7 +415,7 @@
     "track": "algorithmic",
     "action": "caution",
     "price_at_pick": 39.53,
-    "return_5d": null,
+    "return_5d": -10.55,
     "return_30d": null,
     "return_all_time": -10.55
   },
@@ -335,7 +425,7 @@
     "track": "ai",
     "action": "buy",
     "price_at_pick": 12.96,
-    "return_5d": null,
+    "return_5d": -7.1,
     "return_30d": null,
     "return_all_time": -7.1
   },
@@ -345,7 +435,7 @@
     "track": "algorithmic",
     "action": "buy",
     "price_at_pick": 9.3,
-    "return_5d": null,
+    "return_5d": 6.24,
     "return_30d": null,
     "return_all_time": 6.24
   },
@@ -355,7 +445,7 @@
     "track": "algorithmic",
     "action": "caution",
     "price_at_pick": 6.16,
-    "return_5d": null,
+    "return_5d": 5.03,
     "return_30d": null,
     "return_all_time": 5.03
   },
@@ -1547,7 +1637,7 @@
     "price_at_pick": 5.08,
     "return_5d": -4.92,
     "return_30d": null,
-    "return_all_time": 7.87
+    "return_all_time": 6.69
   },
   {
     "ticker": "NWE",
@@ -2416,7 +2506,7 @@
     "action": "caution",
     "price_at_pick": 72.25,
     "return_5d": 11.17,
-    "return_30d": null,
+    "return_30d": 24.44,
     "return_all_time": 24.44
   },
   {
@@ -2426,7 +2516,7 @@
     "action": "buy",
     "price_at_pick": 27.37,
     "return_5d": -0.58,
-    "return_30d": null,
+    "return_30d": -9.72,
     "return_all_time": -9.72
   },
   {
@@ -2436,7 +2526,7 @@
     "action": "buy",
     "price_at_pick": 23.21,
     "return_5d": -0.22,
-    "return_30d": null,
+    "return_30d": 12.67,
     "return_all_time": 12.67
   },
   {
@@ -2446,7 +2536,7 @@
     "action": "caution",
     "price_at_pick": 138.85,
     "return_5d": 9.02,
-    "return_30d": null,
+    "return_30d": 11.38,
     "return_all_time": 11.38
   },
   {
@@ -2456,7 +2546,7 @@
     "action": "buy",
     "price_at_pick": 25.24,
     "return_5d": 3.49,
-    "return_30d": null,
+    "return_30d": 2.42,
     "return_all_time": 2.42
   },
   {
@@ -2466,7 +2556,7 @@
     "action": "buy",
     "price_at_pick": 158.1,
     "return_5d": -9.48,
-    "return_30d": null,
+    "return_30d": -31.02,
     "return_all_time": -31.02
   },
   {
@@ -2476,7 +2566,7 @@
     "action": "caution",
     "price_at_pick": 0.97,
     "return_5d": 11.34,
-    "return_30d": null,
+    "return_30d": 2.06,
     "return_all_time": 2.06
   },
   {
@@ -2486,7 +2576,7 @@
     "action": "buy",
     "price_at_pick": 14.23,
     "return_5d": 2.74,
-    "return_30d": null,
+    "return_30d": 5.27,
     "return_all_time": 5.27
   },
   {
@@ -2496,7 +2586,7 @@
     "action": "buy",
     "price_at_pick": 51.49,
     "return_5d": -13.79,
-    "return_30d": null,
+    "return_30d": -13.83,
     "return_all_time": -13.83
   },
   {
@@ -5337,7 +5427,7 @@
     "price_at_pick": 91.38,
     "return_5d": -2.87,
     "return_30d": -5.96,
-    "return_all_time": -16.95
+    "return_all_time": -16.1
   },
   {
     "ticker": "MLCO",
@@ -5507,7 +5597,7 @@
     "price_at_pick": 91.06,
     "return_5d": -0.07,
     "return_30d": -4.48,
-    "return_all_time": -16.66
+    "return_all_time": -15.8
   },
   {
     "ticker": "MEOH",
