@@ -1,0 +1,1004 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:19:28.759527+00:00",
+  "universe_size": 1434,
+  "universe_coverage": 1.0,
+  "buys": [
+    {
+      "ticker": "ALEC",
+      "name": "Alector, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "action": "buy",
+      "price_at_pick": 3.21,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.7526137871533737,
+        "volume_surge": 1.0,
+        "range_position": 0.9175258492141312,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 96.1,
+      "reasoning": "ALEC is showing strong bullish signals across the board, with perfect scores in trend, volume, and earnings surprise indicating sustained upward momentum and investor confidence. The stock is trading near its 52-week highs while maintaining solid momentum, suggesting buyers remain engaged. All five measured indicators are pointing in the same positive direction, which is reflected in the high composite score of 96.1."
+    },
+    {
+      "ticker": "ALKS",
+      "name": "Alkermes plc - Ordinary Shares",
+      "sector": "Healthcare",
+      "action": "buy",
+      "price_at_pick": 53.45,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.6648973333925632,
+        "volume_surge": 0.8169208959909146,
+        "range_position": 0.8736616396254735,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 93.2,
+      "reasoning": "ALKS is showing strong bullish signals across the board, with perfect scores on trend and earnings surprise indicating solid upward momentum and positive financial performance. The stock is trading near its 52-week highs with robust volume backing the move, suggesting genuine buying interest rather than a thin rally. Momentum remains healthy at 0.66, reinforcing that the upward movement has staying power rather than appearing stretched."
+    },
+    {
+      "ticker": "ATAT",
+      "name": "Atour Lifestyle Holdings Limited - American Depositary Shares",
+      "sector": "Consumer Cyclical",
+      "action": "buy",
+      "price_at_pick": 41.87,
+      "signals": {
+        "trend": 0.892957007315369,
+        "momentum": 0.8500160102944612,
+        "volume_surge": 0.17668121842350523,
+        "range_position": 1.0,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 90.3,
+      "reasoning": "ATAT is showing strong bullish signals across multiple technical measures, with particularly notable strength in its price trend and momentum indicators, plus it's trading at the top of its 52-week range and just delivered an earnings beat. Volume is the one area lagging behind, sitting near neutral, though the other signals are robust enough to push the overall composite score well above the neutral midpoint. The combination of upward price movement, positive earnings surprise, and favorable positioning suggests the stock is in a strong technical position relative to its recent history."
+    }
+  ],
+  "cautions": [
+    {
+      "ticker": "HBAN",
+      "name": "Huntington Bancshares Incorporated - Common Stock",
+      "sector": "Financial Services",
+      "action": "caution",
+      "price_at_pick": 12.64,
+      "signals": {
+        "trend": -1.0,
+        "momentum": -1.0,
+        "volume_surge": -1.0,
+        "range_position": -1.0,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 0.0,
+      "reasoning": "HBAN is showing weakness across every measured dimension, with its trend, momentum, and volume all moving downward while the stock sits near its 52-week lows and has missed earnings expectations. The uniform negative signals suggest the stock is under sustained selling pressure with no offsetting strength in any area. This combination of deteriorating technicals and disappointing results warrants caution for current holders."
+    },
+    {
+      "ticker": "WOOF",
+      "name": "Petco Health and Wellness Company, Inc. - Class A Common Stock",
+      "sector": "Consumer Cyclical",
+      "action": "caution",
+      "price_at_pick": 1.65,
+      "signals": {
+        "trend": -1.0,
+        "momentum": -0.9523311723038934,
+        "volume_surge": -0.8070730982268458,
+        "range_position": -1.0,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 2.0,
+      "reasoning": "WOOF is showing weakness across nearly every technical measure, with price momentum and trend both at their weakest levels while volume is declining alongside the stock. The company is trading near its 52-week low and recently missed earnings expectations, compounding the bearish picture. These signals collectively suggest the stock is under sustained selling pressure with little near-term support from price action or investor sentiment."
+    },
+    {
+      "ticker": "WAFD",
+      "name": "WaFd, Inc. - Common Stock",
+      "sector": "Financial Services",
+      "action": "caution",
+      "price_at_pick": 24.24,
+      "signals": {
+        "trend": -1.0,
+        "momentum": -1.0,
+        "volume_surge": -0.5957403498524213,
+        "range_position": -1.0,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 3.0,
+      "reasoning": "WAFD is showing weakness across nearly every technical measure tracked by this scanner. The stock is trending downward with deteriorating momentum, falling near its 52-week lows, and trading on below-average volume, while recent earnings have disappointed relative to expectations. These combined signals suggest the stock is under sustained selling pressure with little near-term support from price action or company performance."
+    }
+  ],
+  "ai_picks": [
+    {
+      "ticker": "RELY",
+      "name": "Remitly Global, Inc. - Common stock",
+      "sector": "Technology",
+      "action": "buy",
+      "ai_pick": true,
+      "price_at_pick": 25.34,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5904422731852191,
+        "volume_surge": 0.44293103466781725,
+        "range_position": 0.7634262723853327,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": null,
+      "reasoning": "Perfect trend signal (1.0) combined with positive earnings surprise (1.0) and solid momentum (0.59). Technology sector remittance player showing clean technical setup with range position at 0.76, suggesting room to run without being overextended.",
+      "news_context": []
+    },
+    {
+      "ticker": "HTHT",
+      "name": "H World Group Limited - American Depositary Shares",
+      "sector": "Consumer Cyclical",
+      "action": "buy",
+      "ai_pick": true,
+      "price_at_pick": 53.87,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.47751369011104206,
+        "volume_surge": 0.2421890379369498,
+        "range_position": 0.8708463891735083,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": null,
+      "reasoning": "Strong trend (1.0) and earnings surprise (1.0) with reasonable momentum (0.48) in consumer cyclical hospitality. Range position at 0.87 indicates strength without excessive overbought conditions, offering a balanced risk/reward.",
+      "news_context": []
+    },
+    {
+      "ticker": "SNY",
+      "name": "Sanofi - American Depositary Shares",
+      "sector": "Healthcare",
+      "action": "buy",
+      "ai_pick": true,
+      "price_at_pick": 52.83,
+      "signals": {
+        "trend": 0.973590592181518,
+        "momentum": 0.48862393239597846,
+        "volume_surge": 0.0,
+        "range_position": 0.7656150172791265,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": null,
+      "reasoning": "Exceptional trend signal (0.97) with positive earnings surprise (1.0) in healthcare. Momentum at 0.49 is moderate but healthy, and range position at 0.77 suggests the move is not yet exhausted, providing a quality pharma play with fundamental support.",
+      "news_context": []
+    }
+  ],
+  "shortlist": [
+    {
+      "ticker": "ALEC",
+      "name": "Alector, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 3.21,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.7526137871533737,
+        "volume_surge": 1.0,
+        "range_position": 0.9175258492141312,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 96.1
+    },
+    {
+      "ticker": "ALKS",
+      "name": "Alkermes plc - Ordinary Shares",
+      "sector": "Healthcare",
+      "price_at_pick": 53.45,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.6648973333925632,
+        "volume_surge": 0.8169208959909146,
+        "range_position": 0.8736616396254735,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 93.2
+    },
+    {
+      "ticker": "ATAT",
+      "name": "Atour Lifestyle Holdings Limited - American Depositary Shares",
+      "sector": "Consumer Cyclical",
+      "price_at_pick": 41.87,
+      "signals": {
+        "trend": 0.892957007315369,
+        "momentum": 0.8500160102944612,
+        "volume_surge": 0.17668121842350523,
+        "range_position": 1.0,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 90.3
+    },
+    {
+      "ticker": "CHA",
+      "name": "Chagee Holdings Limited - American Depositary Shares, each representing 1 Class A ordinary share",
+      "sector": "Consumer Cyclical",
+      "price_at_pick": 13.19,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.7756014998419525,
+        "volume_surge": 0.0,
+        "range_position": 0.9779830993210157,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 89.5
+    },
+    {
+      "ticker": "SBGI",
+      "name": "Sinclair, Inc. - Class A Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 16.66,
+      "signals": {
+        "trend": 0.8038187423745355,
+        "momentum": 0.7117894584086346,
+        "volume_surge": 0.5637141532922026,
+        "range_position": 0.9024732334704344,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 89.2
+    },
+    {
+      "ticker": "RELY",
+      "name": "Remitly Global, Inc. - Common stock",
+      "sector": "Technology",
+      "price_at_pick": 25.34,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5904422731852191,
+        "volume_surge": 0.44293103466781725,
+        "range_position": 0.7634262723853327,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 88.3
+    },
+    {
+      "ticker": "CTKB",
+      "name": "Cytek Biosciences, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 6.33,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.46544247211085416,
+        "volume_surge": 0.7602172383685861,
+        "range_position": 0.7171715865066512,
+        "earnings_surprise": null
+      },
+      "composite_score": 87.4
+    },
+    {
+      "ticker": "SWIM",
+      "name": "Latham Group, Inc. - Common Stock",
+      "sector": "Industrials",
+      "price_at_pick": 9.37,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.819537997365505,
+        "volume_surge": 0.9503811734927293,
+        "range_position": 1.0,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 87.4
+    },
+    {
+      "ticker": "HTHT",
+      "name": "H World Group Limited - American Depositary Shares",
+      "sector": "Consumer Cyclical",
+      "price_at_pick": 53.87,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.47751369011104206,
+        "volume_surge": 0.2421890379369498,
+        "range_position": 0.8708463891735083,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 86.5
+    },
+    {
+      "ticker": "LLYVA",
+      "name": "Liberty Live Holdings, Inc. - Series A Liberty Live Group Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 113.03,
+      "signals": {
+        "trend": 0.967637589820988,
+        "momentum": 0.6289696041090025,
+        "volume_surge": 0.0,
+        "range_position": 1.0,
+        "earnings_surprise": null
+      },
+      "composite_score": 86.0
+    },
+    {
+      "ticker": "CARL",
+      "name": "Carlsmed, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 24.77,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.8340052450625294,
+        "volume_surge": 0.0,
+        "range_position": 0.8567269031134661,
+        "earnings_surprise": 0.32051282051282076
+      },
+      "composite_score": 85.6
+    },
+    {
+      "ticker": "DDI",
+      "name": "DoubleDown Interactive Co., Ltd. - American Depository Shares",
+      "sector": "Communication Services",
+      "price_at_pick": 16.15,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.4316605991030554,
+        "volume_surge": 0.6630262968817359,
+        "range_position": 1.0,
+        "earnings_surprise": 0.0524658971668423
+      },
+      "composite_score": 85.6
+    },
+    {
+      "ticker": "NAVN",
+      "name": "Navan, Inc. - Class A Common Stock",
+      "sector": "Technology",
+      "price_at_pick": 32.21,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.7225610784067388,
+        "volume_surge": 1.0,
+        "range_position": 0.871298770388883,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 85.2
+    },
+    {
+      "ticker": "CRCT",
+      "name": "Cricut, Inc. - Class A common stock",
+      "sector": "Technology",
+      "price_at_pick": 9.37,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5020331164214977,
+        "volume_surge": -0.03673059783714742,
+        "range_position": 0.833189253607876,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 84.3
+    },
+    {
+      "ticker": "WMG",
+      "name": "Warner Music Group Corp. - Class A Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 33.71,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5119255210192325,
+        "volume_surge": 0.0,
+        "range_position": 0.9290191971587785,
+        "earnings_surprise": 0.7138148553811197
+      },
+      "composite_score": 84.3
+    },
+    {
+      "ticker": "ULCC",
+      "name": "Frontier Group Holdings, Inc. - Common Stock",
+      "sector": "Industrials",
+      "price_at_pick": 9.17,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.6829899014495823,
+        "volume_surge": 0.7390653177511224,
+        "range_position": 1.0,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 84.1
+    },
+    {
+      "ticker": "SGHT",
+      "name": "Sight Sciences, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 13.09,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.8050527259328744,
+        "volume_surge": 0.5201628437262475,
+        "range_position": 1.0,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 84.0
+    },
+    {
+      "ticker": "ROIV",
+      "name": "Roivant Sciences Ltd. - Common Shares",
+      "sector": "Healthcare",
+      "price_at_pick": 43.69,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.3738005988546761,
+        "volume_surge": 0.24124677089199364,
+        "range_position": 0.7312859806137226,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 83.8
+    },
+    {
+      "ticker": "MLAB",
+      "name": "Mesa Laboratories, Inc. - Common Stock",
+      "sector": "Technology",
+      "price_at_pick": 150.82,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.6420720433243534,
+        "volume_surge": 0.40622275866693486,
+        "range_position": 1.0,
+        "earnings_surprise": -0.5341002465078064
+      },
+      "composite_score": 83.4
+    },
+    {
+      "ticker": "SNY",
+      "name": "Sanofi - American Depositary Shares",
+      "sector": "Healthcare",
+      "price_at_pick": 52.83,
+      "signals": {
+        "trend": 0.973590592181518,
+        "momentum": 0.48862393239597846,
+        "volume_surge": 0.0,
+        "range_position": 0.7656150172791265,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 83.4
+    },
+    {
+      "ticker": "DRH",
+      "name": "Diamondrock Hospitality Company - Common Stock",
+      "sector": "Real Estate",
+      "price_at_pick": 14.92,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.29310628421833473,
+        "volume_surge": 0.05221916393864149,
+        "range_position": 0.9283348624364369,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 83.3
+    },
+    {
+      "ticker": "WEN",
+      "name": "Wendy's Company (The) - Common Stock",
+      "sector": "Consumer Cyclical",
+      "price_at_pick": 9.59,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.7980038553765865,
+        "volume_surge": -0.377241786591241,
+        "range_position": 0.9343637792429214,
+        "earnings_surprise": 0.3546855510401155
+      },
+      "composite_score": 83.3
+    },
+    {
+      "ticker": "LILAK",
+      "name": "Liberty Latin America Ltd. - Class C Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 10.13,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.2894279779412453,
+        "volume_surge": 0.27603547866363565,
+        "range_position": 0.901907862195048,
+        "earnings_surprise": null
+      },
+      "composite_score": 83.0
+    },
+    {
+      "ticker": "UPBD",
+      "name": "Upbound Group, Inc. - Common Stock",
+      "sector": "Technology",
+      "price_at_pick": 31.78,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.9307286689707077,
+        "volume_surge": 0.0,
+        "range_position": 1.0,
+        "earnings_surprise": -0.786369593709044
+      },
+      "composite_score": 82.7
+    },
+    {
+      "ticker": "CRVL",
+      "name": "CorVel Corp. - Common Stock",
+      "sector": "Financial Services",
+      "price_at_pick": 89.42,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.16481913110822494,
+        "volume_surge": 0.4950239899632097,
+        "range_position": 0.8289804169781976,
+        "earnings_surprise": null
+      },
+      "composite_score": 82.3
+    },
+    {
+      "ticker": "MSEX",
+      "name": "Middlesex Water Company - Common Stock",
+      "sector": "Utilities",
+      "price_at_pick": 58.95,
+      "signals": {
+        "trend": 0.9251234976123875,
+        "momentum": 0.3214728115388813,
+        "volume_surge": 1.0,
+        "range_position": 0.9009675985778927,
+        "earnings_surprise": -0.5154639175257744
+      },
+      "composite_score": 81.8
+    },
+    {
+      "ticker": "FOSL",
+      "name": "Fossil Group, Inc. - Common Stock",
+      "sector": "Consumer Cyclical",
+      "price_at_pick": 9.81,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.6168456831790898,
+        "volume_surge": 0.5752913752913753,
+        "range_position": 0.9523100325432463,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 81.5
+    },
+    {
+      "ticker": "LIFE",
+      "name": "Ethos Technologies Inc. - Class A Common Stock",
+      "sector": "Financial Services",
+      "price_at_pick": 38.32,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5803455793761367,
+        "volume_surge": 1.0,
+        "range_position": 0.6566772544768724,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 81.3
+    },
+    {
+      "ticker": "BATRK",
+      "name": "Atlanta Braves Holdings, Inc. - Series C Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 58.7,
+      "signals": {
+        "trend": 0.952194305487081,
+        "momentum": 0.7736189938747724,
+        "volume_surge": 0.2794029850746269,
+        "range_position": 1.0,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 81.0
+    },
+    {
+      "ticker": "LLYVK",
+      "name": "Liberty Live Holdings, Inc. - Series C Liberty Live Group Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 114.33,
+      "signals": {
+        "trend": 0.9604109409914771,
+        "momentum": 0.5062999623139705,
+        "volume_surge": 0.29784159667660076,
+        "range_position": 1.0,
+        "earnings_surprise": -0.4046242774566478
+      },
+      "composite_score": 80.9
+    },
+    {
+      "ticker": "MBX",
+      "name": "MBX Biosciences, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 78.91,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.7405528033260009,
+        "volume_surge": -1.0,
+        "range_position": 0.8557917718480024,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 80.3
+    },
+    {
+      "ticker": "VOR",
+      "name": "Vor Biopharma Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 23.96,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.7217419929580285,
+        "volume_surge": 0.3479614923103698,
+        "range_position": 0.8429750329122716,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 80.1
+    },
+    {
+      "ticker": "CRAI",
+      "name": "CRA International,Inc. - Common Stock",
+      "sector": "Industrials",
+      "price_at_pick": 232.98,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.8480713370609498,
+        "volume_surge": -0.0,
+        "range_position": 0.9306615418225304,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 79.9
+    },
+    {
+      "ticker": "SYRE",
+      "name": "Spyre Therapeutics, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 100.12,
+      "signals": {
+        "trend": 1.0,
+        "momentum": -0.08597906673576668,
+        "volume_surge": 0.43369352094184305,
+        "range_position": 0.7753037158259066,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 79.9
+    },
+    {
+      "ticker": "GMAB",
+      "name": "Genmab A/S - American Depositary Shares",
+      "sector": "Healthcare",
+      "price_at_pick": 55.74,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.3326807227931899,
+        "volume_surge": -0.0,
+        "range_position": 0.7672487031059236,
+        "earnings_surprise": null
+      },
+      "composite_score": 79.8
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 1041.1,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.6129554569899001,
+        "volume_surge": 0.0,
+        "range_position": 0.9159458474632691,
+        "earnings_surprise": -0.44786406074327295
+      },
+      "composite_score": 79.6
+    },
+    {
+      "ticker": "SGRY",
+      "name": "Surgery Partners, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 25.76,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.09095659586171437,
+        "volume_surge": -0.0,
+        "range_position": 0.8448611623977358,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 79.6
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc. - Class A Subordinate Voting Shares",
+      "sector": "Technology",
+      "price_at_pick": 161.28,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.4979543510142029,
+        "volume_surge": 1.0,
+        "range_position": 0.5719398113404188,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 79.4
+    },
+    {
+      "ticker": "OPK",
+      "name": "Opko Health, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 1.76,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.21765883285899018,
+        "volume_surge": 0.0,
+        "range_position": 0.650000014901162,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 79.2
+    },
+    {
+      "ticker": "BIIB",
+      "name": "Biogen Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 301.84,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.8027340428380232,
+        "volume_surge": 0.0,
+        "range_position": 0.9108669459708596,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 79.1
+    },
+    {
+      "ticker": "MGNI",
+      "name": "Magnite, Inc. - Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 31.15,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5570256880783462,
+        "volume_surge": 0.2874749282601495,
+        "range_position": 0.9989979730598473,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 79.1
+    },
+    {
+      "ticker": "QNST",
+      "name": "QuinStreet, Inc. - Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 21.61,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.6787770339375834,
+        "volume_surge": 0.2654813798958385,
+        "range_position": 0.8587047723577867,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 79.1
+    },
+    {
+      "ticker": "EWTX",
+      "name": "Edgewise Therapeutics, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 45.39,
+      "signals": {
+        "trend": 1.0,
+        "momentum": -0.000668970012006137,
+        "volume_surge": 0.18681456819939277,
+        "range_position": 0.7458049736379362,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 78.9
+    },
+    {
+      "ticker": "BRZE",
+      "name": "Braze, Inc. - Class A Common Stock",
+      "sector": "Technology",
+      "price_at_pick": 46.55,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.4470486359166928,
+        "volume_surge": 0.42838862640372505,
+        "range_position": 0.9896507210897647,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 78.7
+    },
+    {
+      "ticker": "ARQT",
+      "name": "Arcutis Biotherapeutics, Inc. - Common stock",
+      "sector": "Healthcare",
+      "price_at_pick": 32.15,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.6440762567082715,
+        "volume_surge": 0.41750460918521376,
+        "range_position": 0.7388319160399508,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 78.6
+    },
+    {
+      "ticker": "FOX",
+      "name": "Fox Corporation - Class B Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 63.19,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.4528881040589263,
+        "volume_surge": -0.20636158902615653,
+        "range_position": 0.6613475830190763,
+        "earnings_surprise": null
+      },
+      "composite_score": 78.6
+    },
+    {
+      "ticker": "SBRA",
+      "name": "Sabra Health Care REIT, Inc. - Common Stock",
+      "sector": "Real Estate",
+      "price_at_pick": 21.76,
+      "signals": {
+        "trend": 0.8313009883764647,
+        "momentum": 0.4373904819436678,
+        "volume_surge": -0.021876402303137994,
+        "range_position": 0.8006671340854528,
+        "earnings_surprise": null
+      },
+      "composite_score": 78.6
+    },
+    {
+      "ticker": "IRWD",
+      "name": "Ironwood Pharmaceuticals, Inc. - Class A Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 5.85,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.827799981312069,
+        "volume_surge": 0.0,
+        "range_position": 0.8070738406072973,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 78.4
+    },
+    {
+      "ticker": "FWONA",
+      "name": "Liberty Media Corporation - Series A Common Stock",
+      "sector": "Communication Services",
+      "price_at_pick": 109.85,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5837324651420717,
+        "volume_surge": 0.1351204058043923,
+        "range_position": 1.0,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 78.3
+    },
+    {
+      "ticker": "LIVN",
+      "name": "LivaNova PLC - Ordinary Shares",
+      "sector": "Healthcare",
+      "price_at_pick": 98.61,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5651972210944702,
+        "volume_surge": 0.0,
+        "range_position": 0.9367329348793485,
+        "earnings_surprise": -0.6753307324328933
+      },
+      "composite_score": 78.1
+    },
+    {
+      "ticker": "JOYY",
+      "name": "JOYY Inc. - American Depositary Shares",
+      "sector": "Communication Services",
+      "price_at_pick": 83.95,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.4695360228107628,
+        "volume_surge": 0.3480150527375841,
+        "range_position": 0.940166287051226,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 77.9
+    },
+    {
+      "ticker": "ONC",
+      "name": "BeOne Medicines Ltd. - American Depositary Shares",
+      "sector": "Healthcare",
+      "price_at_pick": 445.8,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.49123582175889646,
+        "volume_surge": 0.29064486830154407,
+        "range_position": 0.929087526822864,
+        "earnings_surprise": -0.9444357141347384
+      },
+      "composite_score": 77.9
+    },
+    {
+      "ticker": "DLTR",
+      "name": "Dollar Tree, Inc. - Common Stock",
+      "sector": "Consumer Defensive",
+      "price_at_pick": 147.88,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.24580820296001976,
+        "volume_surge": 0.09534603706763949,
+        "range_position": 0.8004424487200044,
+        "earnings_surprise": 0.20948992615723766
+      },
+      "composite_score": 77.8
+    },
+    {
+      "ticker": "HCSG",
+      "name": "Healthcare Services Group, Inc. - Common Stock",
+      "sector": "Healthcare",
+      "price_at_pick": 25.62,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.16719615961843884,
+        "volume_surge": -0.07840777853848128,
+        "range_position": 0.7997823671751754,
+        "earnings_surprise": 0.6615893775668898
+      },
+      "composite_score": 77.8
+    },
+    {
+      "ticker": "EXPO",
+      "name": "Exponent, Inc. - Common Stock",
+      "sector": "Industrials",
+      "price_at_pick": 93.28,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5694110186450868,
+        "volume_surge": 0.12241754258789417,
+        "range_position": 0.9629843980064376,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 77.7
+    },
+    {
+      "ticker": "SWBI",
+      "name": "Smith & Wesson Brands, Inc. - Common Stock",
+      "sector": "Industrials",
+      "price_at_pick": 16.16,
+      "signals": {
+        "trend": 0.8987240259684214,
+        "momentum": 0.23578864722119902,
+        "volume_surge": 0.08151738732555473,
+        "range_position": 0.9042496068279053,
+        "earnings_surprise": 0.29850746268656575
+      },
+      "composite_score": 77.6
+    },
+    {
+      "ticker": "ARGX",
+      "name": "argenx SE - American Depositary Shares",
+      "sector": "Healthcare",
+      "price_at_pick": 1143.43,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.7586173161994081,
+        "volume_surge": -0.0,
+        "range_position": 0.805006858844509,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 77.5
+    },
+    {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals International, plc - Class A Ordinary Shares",
+      "sector": "Healthcare",
+      "price_at_pick": 103.05,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.2949058889188326,
+        "volume_surge": 0.7591179221092643,
+        "range_position": 0.7851172754080686,
+        "earnings_surprise": -1.0
+      },
+      "composite_score": 77.2
+    },
+    {
+      "ticker": "QLYS",
+      "name": "Qualys, Inc. - Common Stock",
+      "sector": "Technology",
+      "price_at_pick": 232.44,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.5885855166878324,
+        "volume_surge": 0.0,
+        "range_position": 0.784070765930188,
+        "earnings_surprise": -0.7111572932144778
+      },
+      "composite_score": 76.6
+    },
+    {
+      "ticker": "BZ",
+      "name": "KANZHUN LIMITED - American Depository Shares",
+      "sector": "Communication Services",
+      "price_at_pick": 15.81,
+      "signals": {
+        "trend": 1.0,
+        "momentum": 0.6287818703265813,
+        "volume_surge": 0.0,
+        "range_position": -0.13924884260270487,
+        "earnings_surprise": 1.0
+      },
+      "composite_score": 76.5
+    }
+  ]
+}
