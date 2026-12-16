@@ -1,29 +1,29 @@
 [
   {
     "track": "buy",
-    "picks_count": 361,
-    "avg_return_5d": -0.7,
-    "avg_return_30d": -2.13,
-    "avg_return_all_time": -10.24,
-    "win_rate": 0.45,
+    "picks_count": 364,
+    "avg_return_5d": -0.73,
+    "avg_return_30d": -2.07,
+    "avg_return_all_time": -10.16,
+    "win_rate": 0.44,
     "since": "2026-07-03"
   },
   {
     "track": "ai",
-    "picks_count": 339,
-    "avg_return_5d": -1.55,
-    "avg_return_30d": -6.87,
-    "avg_return_all_time": -12.32,
+    "picks_count": 342,
+    "avg_return_5d": -1.58,
+    "avg_return_30d": -6.85,
+    "avg_return_all_time": -12.21,
     "win_rate": 0.45,
     "since": "2026-07-07"
   },
   {
     "track": "caution",
-    "picks_count": 359,
-    "avg_return_5d": 26.08,
-    "avg_return_30d": 36.42,
-    "avg_return_all_time": 7.07,
-    "win_rate": 0.53,
+    "picks_count": 362,
+    "avg_return_5d": 25.91,
+    "avg_return_30d": 35.85,
+    "avg_return_all_time": 7.01,
+    "win_rate": 0.52,
     "since": "2026-07-03"
   }
 ]
